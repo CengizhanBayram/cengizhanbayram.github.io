@@ -588,6 +588,9 @@ html[data-lang="en"] .lang [data-l="en"] { color: var(--gold-2); }
 .recall-bar span { position: absolute; inset: 0; background: linear-gradient(90deg, var(--red), var(--gold-2)); transform-origin: 0 50%; transition: transform 1s var(--ease); }
 .fig-rope figcaption { display: flex; flex-wrap: wrap; gap: 8px; color: var(--faint); font-size: 0.6rem; line-height: 1.6; }
 
+.pub-journal { margin-bottom: 0; }
+.pub-journal > .viz-bits { align-self: center; margin: 0; }
+
 .pub-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
 .pub-card { display: flex; flex-direction: column; padding: clamp(22px, 3vw, 32px); }
 .pub-card > p:not(.pub-meta):not(.pub-venue):not(.pub-trans):not(.pub-authors) { color: var(--muted); font-size: 0.95rem; }
